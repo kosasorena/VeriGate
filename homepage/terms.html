@@ -1,1 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>利用規約 - VeriGate</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #818cf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      padding: 1.25rem 2rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .logo { font-size: 1.25rem; font-weight: 700; color: var(--text); text-decoration: none; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    main {
+      flex: 1;
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 2.5rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border); padding-bottom: 0.25rem; }
+    p, ul { margin-bottom: 1rem; color: #cbd5e1; }
+    ul { padding-left: 1.5rem; }
+    a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    footer a { color: var(--muted); margin: 0 0.75rem; text-decoration: none; }
+    footer a:hover { color: var(--text); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">VeriGate</a>
+    <nav>
+      <a href="index.html">ホーム</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="https://github.com/kosasorena/verigate/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </header>
 
+  <main>
+    <h1>利用規約 (Terms of Service)</h1>
+    <p class="updated">最終更新日: 2026年12月17日（仮版）</p>
+
+    <p>この利用規約（以下「本規約」）は、Discord Bot「VeriGate」（以下「本ボット」）の利用条件を定めるものです。本ボットをDiscordサーバーに導入または利用した時点で、本規約に同意したものとみなします。</p>
+
+    <h2>1. 禁止事項</h2>
+    <p>ユーザーは、本ボットの利用にあたり、以下の行為を行ってはなりません。</p>
+    <ul>
+      <li>Discordの利用規約およびコミュニティガイドラインに違反する行為</li>
+      <li>本ボットに対する過度な負荷をかける行為、または運営を妨害する行為</li>
+      <li>本ボットの不具合や脆弱性を意図的に悪用する行為</li>
+      <li>違法または公序良俗に反する目的での利用</li>
+    </ul>
+
+    <h2>2. サービスの変更・停止</h2>
+    <p>運営者は、事前の通知なく本ボットの機能の変更、追加、または提供の中断・終了を行うことができるものとします。</p>
+
+    <h2>3. 免責事項</h2>
+    <p>本ボットは現状有姿で提供されます。本ボットの利用または利用不能によって生じたサーバー内のトラブル、データ損失、その他の損害について、運営者は一切の責任を負いません。</p>
+
+    <h2>4. 規約の変更</h2>
+    <p>運営者は、必要に応じて本規約を改定できるものとします。変更後の規約は、本ページに掲載された時点から効力を生じます。</p>
+
+    <h2>5. お問い合わせ</h2>
+    <p>本規約に関するお問い合わせは、<a href="https://github.com/kosasorena/verigate/" target="_blank" rel="noopener noreferrer">GitHubリポジトリ</a>のIssue等よりご連絡ください。</p>
+  </main>
+
+  <footer>
+    <div style="margin-bottom: 0.5rem;">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://github.com/kosasorena/verigate/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <p>&copy; 2026 VeriGate. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,1 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VeriGate - Discord Bot</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #5865f2;
+      --accent-hover: #4752c4;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      padding: 1.25rem 2rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .logo { font-size: 1.25rem; font-weight: 700; color: var(--text); text-decoration: none; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; transition: color 0.2s; }
+    nav a:hover { color: var(--text); }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 2.5rem; margin-bottom: 1rem; letter-spacing: -0.02em; }
+    p.lead { font-size: 1.1rem; color: var(--muted); margin-bottom: 2.5rem; max-width: 600px; }
+    .btn-group { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+    .btn-primary { background-color: var(--accent); color: #fff; }
+    .btn-primary:hover { background-color: var(--accent-hover); transform: translateY(-1px); }
+    .btn-secondary { background-color: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background-color: #334155; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    footer a { color: var(--muted); margin: 0 0.75rem; text-decoration: none; }
+    footer a:hover { color: var(--text); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">VeriGate</a>
+    <nav>
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="https://github.com/kosasorena/verigate/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </header>
 
+  <main>
+    <h1>VeriGate</h1>
+    <p class="lead">
+      Discordサーバー向けの認証・管理用ボット（仮ページ）。<br>
+      以下のボタンからサーバーへ簡単に導入できます。
+    </p>
+    <div class="btn-group">
+      <a href="https://discord.com/oauth2/authorize?client_id=1583055255980085490&permissions=8&integration_type=0&scope=bot" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+        Discordサーバーに導入する
+      </a>
+      <a href="https://github.com/kosasorena/verigate/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+        GitHubリポジトリ
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div style="margin-bottom: 0.5rem;">
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://github.com/kosasorena/verigate/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <p>&copy; 2026 VeriGate. All rights reserved.</p>
+  </footer>
+</body>
+</html>
